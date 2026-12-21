@@ -1,6 +1,6 @@
 return {
 	UnsupportedMessage = "Purge doesnt support this game!",
 	Games = {
-		[2474168535] = { "YOUR_LUAPROT_SCRIPT_ID_1" },
+		[128412808773439] = { "46830325843233581093" },
 	},
 }
