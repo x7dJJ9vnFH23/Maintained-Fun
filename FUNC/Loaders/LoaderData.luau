@@ -1,9 +1,9 @@
 return {
 	UnsupportedMessage = "Purge doesnt support this game!",
 	Games = {
-		[128412808773439] = {
-			Free = "46830325843233581093",
-			Premium = "YOUR_PREMIUM_SCRIPT_ID",
+		[2772610559] = {
+			Free = "57265864542186950033",
+			Premium = "98619684776988496048",
 		},
 	},
 }
