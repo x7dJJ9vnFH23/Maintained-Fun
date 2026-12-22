@@ -1,5 +1,5 @@
 local Players = game:GetService("Players")
-local LoaderData = loadstring(game:HttpGet("https://raw.githubusercontent.com/x7dJJ9vnFH23/Maintained-Fun/refs/heads/main/FUNC/LoaderData.luau", true))()
+local LoaderData = loadstring(game:HttpGet("https://raw.githubusercontent.com/x7dJJ9vnFH23/Maintained-Fun/refs/heads/main/FUNC/Loaders/LoaderData.luau", true))()
 
 local games = type(LoaderData) == "table" and LoaderData.Games or LoaderData
 local entry = type(games) == "table" and (games[game.PlaceId] or games[game.GameId])
