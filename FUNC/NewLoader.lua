@@ -48,6 +48,12 @@ local scripts = {
 local scriptURL = scripts[Place] or scripts[Game]
 
 if scriptURL then
+    local StarterGui = game:GetService("StarterGui")
+    StarterGui:SetCore("SendNotification", {
+        Title = "⚠️ PURGE - IMPORTANT NOTICE",
+        Text = "Many games are currently NOT WORKING! Join our Discord for updates and fixes.",
+        Duration = 10
+    })
     loadstring(game:HttpGet(scriptURL, true))()
 else
     warn("Purge doesnt support this game!")
